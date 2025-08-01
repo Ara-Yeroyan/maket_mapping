@@ -126,8 +126,8 @@ Can:
 ## 📚 References
 
 - 📘 [COLMAP Documentation](https://colmap.github.io/)  
-- 📷 [Photogrammetry Tutorial](https://learnopengl.com/Guest-Articles/2021/Photogrammetry)  
-- 🛠️ [OpenMVS](https://cdcseacave.github.io/openMVS/)  
+- 📷 [Photogrammetry Tutorial](https://learnopengl.com/Guest-Articles/2021/CSM)  
+- 🛠️ [OpenMVS](https://github.com/cdcseacave/openMVS)  
 - 🌍 [PROJ Coordinate Transforms](https://proj.org/)
 
 ---
